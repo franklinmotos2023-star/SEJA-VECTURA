@@ -330,7 +330,7 @@ export default function App() {
       metricLabel: "Taxa de Segurança",
       metricValue: "Integração Segura",
       accentText: "Banco de dados sincronizado em tempo real",
-      link: "https://franklin-motos-ponto-eletronico-909009439742.us-west1.run.app",
+      link: "https://vectura-ponto-eletronico-177673192884.us-west1.run.app/",
       mockUI: {
         title: "Ponto Eletrônico Mobile",
         status: "Sucesso de Carga",
